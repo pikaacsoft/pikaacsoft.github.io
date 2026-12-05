@@ -1,4 +1,1 @@
-# app-ads.txt for PIKAAC SOFT
-# AdMob > Apps > View all apps > app-ads.txt 에 나오는 줄을 아래에 붙여 넣고 맨 앞의 # 을 지우세요.
-# (pub- 뒤 숫자는 본인 AdMob 게시자 ID입니다. f08c47fec0942fa0 은 Google 고정값)
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-1661546742261266, DIRECT, f08c47fec0942fa0
