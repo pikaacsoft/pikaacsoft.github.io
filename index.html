@@ -4,31 +4,89 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PIKAAC SOFT</title>
+<meta name="description" content="PIKAAC SOFT — indie games for mobile and PC. 인디 모바일·PC 게임 개발사.">
 <style>
-  :root { color-scheme: light; }
-  body { margin: 0; background: #FFF7E0; color: #3B2C24; font: 16px/1.7 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
-  h1 { font-size: 1.8rem; margin: 0 0 4px; letter-spacing: .02em; }
-  .meta { color: #6B5B4F; margin: 0 0 32px; }
-  .card { background: #fff; border-radius: 16px; padding: 20px 24px; box-shadow: 0 4px 16px rgba(89,56,13,.10); margin-bottom: 16px; }
-  .card h2 { font-size: 1.15rem; margin: 0 0 4px; }
-  .card p { margin: 0 0 8px; }
-  a { color: #C8441A; }
-  footer { color: #6B5B4F; font-size: .9rem; margin-top: 32px; }
+  :root { color-scheme: light; --bg: #FFF7E0; --ink: #3B2C24; --sub: #6B5B4F; --accent: #C8441A; --card: #fff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.7 -apple-system, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif; }
+  main { max-width: 880px; margin: 0 auto; padding: 56px 20px 64px; }
+  header { margin-bottom: 40px; }
+  h1 { font-size: 2.2rem; margin: 0 0 6px; letter-spacing: .04em; }
+  .lead { color: var(--sub); margin: 0; font-size: 1.05rem; }
+  h2 { font-size: 1.05rem; color: var(--sub); letter-spacing: .08em; text-transform: uppercase; margin: 40px 0 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(380px, 1fr)); gap: 16px; }
+  .card { display: flex; gap: 18px; background: var(--card); border-radius: 18px; padding: 20px; box-shadow: 0 4px 16px rgba(89,56,13,.10); }
+  .card img { width: 96px; height: 96px; border-radius: 22px; flex: none; object-fit: cover; box-shadow: 0 2px 8px rgba(0,0,0,.12); }
+  .card h3 { font-size: 1.1rem; margin: 0; line-height: 1.35; }
+  .card .en { color: var(--sub); font-size: .9rem; margin: 0 0 6px; }
+  .card p { margin: 0 0 8px; font-size: .95rem; }
+  .badge { display: inline-block; font-size: .8rem; font-weight: 600; padding: 2px 10px; border-radius: 999px; background: #FDE6C8; color: #8A4B12; margin-bottom: 8px; white-space: nowrap; }
+  .badge.live { background: #DDF2D8; color: #2F6B22; }
+  .links { font-size: .9rem; }
+  .links a + a::before { content: "·"; color: var(--sub); margin: 0 8px; display: inline-block; }
+  a { color: var(--accent); }
+  footer { color: var(--sub); font-size: .9rem; margin-top: 48px; border-top: 1px solid #EADBC0; padding-top: 20px; }
+  @media (max-width: 440px) { .grid { grid-template-columns: 1fr; } .card img { width: 72px; height: 72px; border-radius: 16px; } }
 </style>
 </head>
 <body>
 <main>
-<h1>PIKAAC SOFT</h1>
-<p class="meta">Indie mobile games · 인디 모바일 게임</p>
+<header>
+  <h1>PIKAAC SOFT</h1>
+  <p class="lead">짧게 즐겨도 오래 남는 게임을 만듭니다.<br>Small games, made with care — for mobile and PC.</p>
+</header>
 
-<div class="card">
-  <h2>Brain Flip Puzzle (브레인 플립 퍼즐)</h2>
-  <p>칩을 밀어 줄 전체를 같은 색으로 뒤집는 퍼즐. A calm sliding-colour puzzle.</p>
-  <p><a href="brain-flip-puzzle/privacy/">개인정보처리방침 / Privacy Policy</a></p>
+<h2>Mobile · 모바일</h2>
+<div class="grid">
+  <div class="card">
+    <img src="images/brain-flip-puzzle.png" alt="Brain Flip Puzzle icon">
+    <div>
+      <h3>브레인 플립 퍼즐</h3>
+      <p class="en">Brain Flip Puzzle</p>
+      <span class="badge">Google Play · 출시 준비 중</span>
+      <p>칩을 밀어 줄 전체를 같은 색으로 뒤집는 퍼즐.<br>A calm sliding-colour puzzle.</p>
+      <p class="links"><a href="brain-flip-puzzle/privacy/">개인정보처리방침 / Privacy Policy</a></p>
+    </div>
+  </div>
+  <div class="card">
+    <img src="images/transfer-station.png" alt="Transfer Station: Commute icon">
+    <div>
+      <h3>모여라 환승역</h3>
+      <p class="en">Transfer Station: Commute</p>
+      <span class="badge">Google Play · 출시 준비 중</span>
+      <p>한 손으로 즐기는 출퇴근길 퍼즐.<br>A one-hand commute puzzle.</p>
+      <p class="links"><a href="transfer-station/privacy/">개인정보처리방침 / Privacy Policy</a></p>
+    </div>
+  </div>
 </div>
 
-<footer>문의 Contact: <a href="mailto:pikaacsoft@gmail.com">pikaacsoft@gmail.com</a></footer>
+<h2>PC</h2>
+<div class="grid">
+  <div class="card">
+    <img src="images/phone-repair-center.png" alt="Phone Repair Center Simulator icon">
+    <div>
+      <h3>Phone Repair Center Simulator</h3>
+      <p class="en">휴대폰 수리점 시뮬레이션</p>
+      <span class="badge live">STOVE · 지금 출시</span>
+      <p>휴대폰을 분해하고 고치며 나만의 수리점을 키워 보세요.<br>Take phones apart, fix them, and grow your own repair shop.</p>
+      <p class="links"><a href="https://store.onstove.com/ko/games/106276">STOVE에서 보기 / View on STOVE</a></p>
+    </div>
+  </div>
+  <div class="card">
+    <img src="images/snowflake-collector.png" alt="Snowflake Collector icon">
+    <div>
+      <h3>눈송이 수집가</h3>
+      <p class="en">Snowflake Collector</p>
+      <span class="badge">STOVE · 12월 23일 출시</span>
+      <p>떨어지는 눈송이를 모아 도감을 채우는 겨울 수집 게임.<br>Catch falling snowflakes and fill your collection.</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  문의 Contact: <a href="mailto:pikaacsoft@gmail.com">pikaacsoft@gmail.com</a><br>
+  © 2026 PIKAAC SOFT
+</footer>
 </main>
 </body>
 </html>
